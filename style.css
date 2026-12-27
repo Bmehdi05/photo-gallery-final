@@ -1,0 +1,23 @@
+main { max-width: 600px; margin: 0 auto; }
+
+#image {
+  height: 400px;
+  background-color: #4b2bb0;
+  background-size: cover;
+  background-position: center;
+  color: white;
+  text-shadow: 1px 1px 4px black;
+  font-size: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.preview {
+  width: 180px;
+  height: 120px;
+  object-fit: cover;
+  margin: 10px 5px;
+}
+
+.preview:focus { outline: 4px solid #4b2bb0; }
